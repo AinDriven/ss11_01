@@ -1,0 +1,136 @@
+﻿=== FULL SUITE ===
+
+> test
+> node --test
+
+TAP version 13
+# Subtest: S1: đặt lịch cho buổi họp sắp tới
+ok 1 - S1: đặt lịch cho buổi họp sắp tới
+  ---
+  duration_ms: 422.9483
+  type: 'test'
+  ...
+# Subtest: S2: hủy được lịch chưa bắt đầu
+ok 2 - S2: hủy được lịch chưa bắt đầu
+  ---
+  duration_ms: 42.1339
+  type: 'test'
+  ...
+# Subtest: S3: khung giờ đã hủy đặt lại được
+ok 3 - S3: khung giờ đã hủy đặt lại được
+  ---
+  duration_ms: 47.2075
+  type: 'test'
+  ...
+# Subtest: S4: hủy lịch đã qua bị từ chối
+ok 4 - S4: hủy lịch đã qua bị từ chối
+  ---
+  duration_ms: 21.2652
+  type: 'test'
+  ...
+# Subtest: S5: hủy lịch đúng vào lúc "bây giờ" bị từ chối (ranh giới)
+ok 5 - S5: hủy lịch đúng vào lúc "bây giờ" bị từ chối (ranh giới)
+  ---
+  duration_ms: 18.7545
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 935.0396
+
+=== SINGLE: S1 ===
+TAP version 13
+# Subtest: S1: đặt lịch cho buổi họp sắp tới
+ok 1 - S1: đặt lịch cho buổi họp sắp tới
+  ---
+  duration_ms: 374.1941
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 909.7775
+
+=== SINGLE: S2 ===
+TAP version 13
+# Subtest: S2: hủy được lịch chưa bắt đầu
+ok 1 - S2: hủy được lịch chưa bắt đầu
+  ---
+  duration_ms: 526.7527
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 935.0795
+
+=== SINGLE: S3 ===
+TAP version 13
+# Subtest: S3: khung giờ đã hủy đặt lại được
+ok 1 - S3: khung giờ đã hủy đặt lại được
+  ---
+  duration_ms: 383.3567
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 707.7988
+
+=== SINGLE: S4 ===
+TAP version 13
+# Subtest: S4: hủy lịch đã qua bị từ chối
+ok 1 - S4: hủy lịch đã qua bị từ chối
+  ---
+  duration_ms: 356.928
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 824.8941
+
+=== SINGLE: S5 ===
+TAP version 13
+# Subtest: S5: hủy lịch đúng vào lúc "bây giờ" bị từ chối (ranh giới)
+ok 1 - S5: hủy lịch đúng vào lúc "bây giờ" bị từ chối (ranh giới)
+  ---
+  duration_ms: 457.4676
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 881.3558
+
